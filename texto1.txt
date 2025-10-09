@@ -1,2 +1,3 @@
 Iniciando las clases de Git
 Hola Mundo desde Git
+Vamos a prepararlos para trabajar en forma colaborativa
